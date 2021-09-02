@@ -1,4 +1,4 @@
-Welcome to the **SuperCollider** website wiki!
+Welcome to the **SuperCollider** _website_ wiki!
 
 The website lives on https://supercollider.github.io.
 
